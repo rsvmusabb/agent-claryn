@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Claryn AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Native HTML5 Audio for Instant Voice Playback -->
+    <audio id="welcome-audio" src="assets/welcome.mp3" preload="auto"></audio>
+
+    <!-- Main Card Widget Container -->
+    <div class="claryn-card">
+        
+        <!-- Header Bar -->
+        <header class="card-header pywebview-drag-region">
+            <div class="status-badge" title="Status Claryn">
+                <span class="status-dot"></span>
+                <span class="status-text">Online</span>
+            </div>
+            
+            <div class="brand-title">
+                <span class="sparkle-icon">✨</span>
+                <span class="brand-name">Claryn</span>
+            </div>
+            
+            <div class="window-controls">
+                <button type="button" id="btn-minimize" class="ctrl-btn min-btn" title="Minimize">─</button>
+                <button type="button" id="btn-close" class="ctrl-btn close-btn" title="Tutup">✕</button>
+            </div>
+        </header>
+
+        <!-- Stage Area (Avatar Canvas) -->
+        <div class="avatar-stage pywebview-drag-region">
+            <video id="bg-video" class="avatar-video video-dim" autoplay loop muted playsinline>
+                <source src="assets/live_bg.mp4" type="video/mp4">
+            </video>
+            
+            <!-- Vignette & Glow Overlay -->
+            <div class="stage-vignette"></div>
+
+            <!-- Speaking Indicator Glow / Waves -->
+            <div id="speaking-badge" class="speaking-badge hidden">
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span class="wave-bar"></span>
+                <span>Bicara...</span>
+            </div>
+
+            <!-- Speech Bubble (Floating Glass Overlay) -->
+            <div id="bubble-container" class="bubble-container">
+                <div class="bubble-header">
+                    <div class="bubble-tag">
+                        <span>🌸 Claryn</span>
+                    </div>
+                    <button type="button" id="close-bubble" class="bubble-close-btn" title="Tutup pesan">✕</button>
+                </div>
+                
+                <div id="chat-content" class="chat-content">
+                    <p id="typing-text">Halo Bos manis, Claryn disini, siap ngebantu apapun yang lo mau~ ✨</p>
+                    <span id="cursor" class="blink">|</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Dock (Input & Quick Chips) -->
+        <footer class="card-dock">
+            <!-- Quick Suggestion Chips -->
+            <div class="quick-chips">
+                <button type="button" class="chip" onclick="quickAsk('Liat layar gue dong, ada error ga?')">👁️ Liat Layar</button>
+                <button type="button" class="chip" onclick="quickAsk('Cari info update terbaru')">🌐 Cari Web</button>
+                <button type="button" class="chip" onclick="quickAsk('Ingat ya preferensi gue')">🧠 Catat</button>
+            </div>
+
+            <!-- Input Form Capsule -->
+            <form id="chat-form" class="dock-form">
+                <div class="input-wrapper">
+                    <input type="text" id="chat-input" placeholder="Ketik sesuatu buat Claryn..." autocomplete="off">
+                    <button type="submit" id="send-btn" class="send-btn" title="Kirim">
+                        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </form>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
