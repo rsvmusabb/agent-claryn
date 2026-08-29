@@ -1,0 +1,20 @@
+# Core AI & SDKs
+google-genai>=1.0.0
+openai>=1.50.0
+python-dotenv>=1.0.0
+
+# Desktop GUI & WebView
+pywebview>=5.0.0
+mutagen>=1.47.0
+
+# Vision & Screen Automation
+Pillow>=10.0.0
+pyautogui>=0.9.54
+
+# Web Research & Scraping
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+duckduckgo-search>=7.0.0
+
+# Local Vector Database & RAG
+chromadb>=0.5.0
