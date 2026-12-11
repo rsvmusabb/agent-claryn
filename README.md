@@ -1,11 +1,19 @@
-# 🌸 Claryn, Personal AI Desktop Assistant
-
-[![Stars](https://img.shields.io/github/stars/rsvmusabb/agent-claryn)](https://github.com/rsvmusabb/agent-claryn/stargazers)
-[![Forks](https://img.shields.io/github/forks/rsvmusabb/agent-claryn)](https://github.com/rsvmusabb/agent-claryn/network/members)
-
 <p align="center">
   <img src="assets/claryn.png" alt="Claryn Persona" width="180" style="border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
 </p>
+
+# 🌸 Claryn, Personal AI Desktop Assistant
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB" alt="Python">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen" alt="PRs welcome">
+  <img src="https://img.shields.io/github/last-commit/rsvmusabb/agent-claryn" alt="Last commit">
+  <img src="https://img.shields.io/github/repo-size/rsvmusabb/agent-claryn" alt="Repo size">
+</p>
+
+<p align="center"><i>Gemini dan Groq · Vision layar · Riset web real time · Memori jangka panjang</i></p>
+
+<p align="center"><img src="https://skillicons.dev/icons?i=python,windows,github,md" alt="Tech"></p>
 
 <p align="center">
   <strong>Asisten Pribadi Desktop Berbasis AI Generatif Modern, Multi Modal dan Agentic OS Control</strong><br>
@@ -13,8 +21,6 @@
 </p>
 
 Claryn adalah asisten desktop pribadi berbahasa Indonesia yang tinggal di layar pengguna. Dia memanggil penggunanya Bos atau Mas, menjawab dengan nada manis dan tenang, lalu mengerjakan tugasnya sendiri: menulis kode, mengolah file, mencari di web, sampai menganalisa isi layar. Dibangun dengan Python dan antarmuka Webview2, Claryn dirancang untuk dipakai harian di desktop Windows.
-
----
 
 ## 🌟 Fitur Utama
 
