@@ -131,6 +131,7 @@ python tests/test_assistant.py
 ## 🔒 Standar Keamanan dan Kode
 
 - **Prinsip Least Privilege:** File rahasia (`.env`, token, database lokal) terlindungi di `.gitignore`.
+- **Perlindungan Root Proyek:** Tool hapus menolak menghapus direktori root proyek itu sendiri, jadi perintah hapus rekursif tidak bisa menghapus seluruh aplikasi.
 - **Zero Raw Leak:** Output model disanitasi secara otomatis dari tag internal (`<think>`, XML syntax) sebelum sampai ke UI chat.
 - **Single Responsibility Principle:** Pemisahan total antara *Core Logic*, *Tools Execution*, dan *Frontend Presentation*.
 - **Workspace Rapi:** Setiap program yang Claryn buat otomatis masuk ke folder proyek sendiri di dalam `projects/`, bukan berserakan di root.

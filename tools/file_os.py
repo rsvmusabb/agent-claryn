@@ -1,6 +1,8 @@
 import os
 import shutil
+from pathlib import Path
 from typing import Optional
+from core.config import BASE_DIR
 from core.security import konfirmasi_user, _safe_path
 
 def baca_file(nama_file: str) -> str:
@@ -65,6 +67,8 @@ def hapus_file_atau_folder(path_target: str) -> str:
         return "Dibatalkan oleh Bos."
     try:
         path = _safe_path(path_target)
+        if Path(path) == Path(BASE_DIR).resolve():
+            return "Error: Direktori root proyek tidak boleh dihapus."
         if os.path.isfile(path):
             os.remove(path)
             return f"File '{path_target}' berhasil dihapus."
